@@ -19,8 +19,8 @@
 ### 🚀 Sobre mim
 
 - 🧠 **Idade:** 20 anos | **Local:** São Paulo - SP 🇧🇷
-- 💼 **Momento atual:** Atuando como **Estagiário de TI** (Atlantic Solutions)[cite: 1] com sólida experiência prévia em suporte e Service Desk N1/N2.
-- 🎓 **Formação:** Cursando Análise e Desenvolvimento de Sistemas (UNICID)[cite: 2], complementado por formações na FIAP e SENAI (Python, Data Science e lógica).
+- 💼 **Momento atual:** Atuando como **Estagiário de TI** (Atlantic Solutions com sólida experiência prévia em suporte e Service Desk N1/N2.
+- 🎓 **Formação:** Cursando Análise e Desenvolvimento de Sistemas (UNICID), complementado por formações na FIAP e SENAI (Python, Data Science e lógica).
 - 💻 **Foco em Código:** Desenvolvendo soluções em **Python**, manipulando dados, estruturando bancos com **MySQL** e construindo a base web com **HTML5, CSS3 e JavaScript**.
 - 💡 **Perfil:** **Curioso** e **criativo** por natureza, apaixonado por transformar ideias em código, resolver problemas complexos e criar automações eficientes.
 
