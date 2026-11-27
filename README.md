@@ -44,13 +44,6 @@
 ---
 
 ### 🎮 Fora do Código
-Sempre explorando novas ideias, mídias e histórias. No meu tempo livre você vai me encontrar:
-- 📚 Lendo mangás e quadrinhos.
-- 🎬 Assistindo a bons filmes.
-- 🎮 Jogando (especialmente games focados em história e narrativa).
-
-
-### 🎮 Fora do Código
 
 Sempre explorando novas ideias, mídias e histórias. No meu tempo livre você vai me encontrar:
 - 📚 Lendo livros, mangá e quadrinhos.
