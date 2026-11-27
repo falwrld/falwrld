@@ -49,6 +49,30 @@ Sempre explorando novas ideias, mídias e histórias. No meu tempo livre você v
 - 🎬 Assistindo a bons filmes.
 - 🎮 Jogando (especialmente games focados em história e narrativa).
 
+
+<div align="center">
+
+### 🎬 Meu Letterboxd
+
+<a href="https://letterboxd.com/felipe_wrld/">
+  <img src="https://img.shields.io/badge/Letterboxd-felipe__wrld-202020?style=for-the-badge&logo=letterboxd&logoColor=white" />
+</a>
+
+<br><br>
+
+<img src="https://raw.githubusercontent.com/falwrld/falwrld/main/images/github-letterboxd-dark.svg" width="100%" />
+
+<br>
+
+<img src="https://raw.githubusercontent.com/falwrld/falwrld/main/images/letterboxd-profile-dark.svg" width="70%" />
+
+<br>
+
+<img src="https://raw.githubusercontent.com/falwrld/falwrld/main/images/letterboxd-review-2026-dark.svg" width="90%" />
+
+</div>
+
+
 ---
 
 ### 📊 Estatísticas do GitHub
