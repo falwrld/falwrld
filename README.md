@@ -53,8 +53,8 @@ Sempre explorando novas ideias, mídias e histórias. No meu tempo livre você v
 ### 🎮 Fora do Código
 
 Sempre explorando novas ideias, mídias e histórias. No meu tempo livre você vai me encontrar:
-- 📚 Lendo mangás e quadrinhos.
-- 🎬 Assistindo a bons filmes.
+- 📚 Lendo livros, mangá e quadrinhos.
+- 🎬 Assistindo a Filmes e registrando em meu letterboxd.
 - 🎮 Jogando, especialmente games focados em história e narrativa.
 
 ---
