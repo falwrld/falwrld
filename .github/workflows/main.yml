@@ -1,5 +1,5 @@
 
-name: Update Letterboxd Graph
+name: Update Letterboxd
 
 on:
   schedule:
@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 jobs:
-  update-graph:
+  update:
     runs-on: ubuntu-latest
 
     steps:
@@ -19,7 +19,5 @@ jobs:
       - uses: nichtlegacy/letterboxd-graph@v2
         with:
           username: felipe_wrld
+          scope: all
           years: "last 2"
-          review-years: "last 2"
-          badge-style: "dot"
-          badge-stats: "films,rating,streak,days"
